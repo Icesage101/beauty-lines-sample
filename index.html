@@ -1,0 +1,449 @@
+<!DOCTYPE html>
+<html lang="en-CA">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Beauty Lines | Medical Aesthetics in Toronto</title>
+<meta name="description" content="Beauty Lines is a medical aesthetics clinic in Toronto, Ontario. By appointment only. Complimentary consultations are the first step toward a personalised treatment plan.">
+<meta property="og:title" content="Beauty Lines | Medical Aesthetics in Toronto">
+<meta property="og:description" content="By appointment only. A complimentary consultation is the first step toward a personalised treatment plan. Never rushed.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#2e1230">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%232e1230'/%3E%3Ctext x='32' y='43' font-family='Georgia' font-size='34' fill='%23faf6f1' text-anchor='middle'%3EB%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,500;1,9..144,300;1,9..144,400&family=Manrope:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{
+  --porcelain:#faf6f1; --porcelain-2:#f3ece5; --ink:#2a162c; --plum:#2e1230; --plum-2:#471a45;
+  --berry:#7a2455; --berry-soft:#a34a7c; --silver:#c9cbd3; --silver-2:#e6e7ec; --muted:#6f5d6e;
+  --r-outer:28px; --r-inner:18px; --r-chip:999px;
+  --shadow:0 1px 2px rgba(46,18,48,.05),0 8px 24px rgba(46,18,48,.07),0 24px 56px rgba(46,18,48,.08);
+  --ease:cubic-bezier(.2,0,0,1);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--porcelain-2);color:var(--ink);font-family:Manrope,system-ui,sans-serif;line-height:1.55;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+.wrap{max-width:1240px;margin:0 auto;padding:18px 18px 28px}
+.label{font-family:"JetBrains Mono",monospace;font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--berry);font-weight:500}
+.label.light{color:#e9c9dc}
+
+/* top bar */
+.top{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:10px 6px 18px;flex-wrap:wrap}
+.wordmark{font-family:Fraunces,Georgia,serif;font-size:27px;font-weight:500;letter-spacing:.01em}
+.wordmark em{font-style:italic;font-weight:300;color:var(--berry)}
+.top nav{display:flex;gap:22px;font-size:14px;font-weight:600}
+.top nav a{text-decoration:none;color:var(--muted);transition:color 150ms ease-out}
+.top nav a:hover{color:var(--plum)}
+.top .call{font-family:"JetBrains Mono",monospace;font-size:13px;text-decoration:none;border:1px solid var(--silver);background:var(--porcelain);padding:9px 16px;border-radius:var(--r-chip)}
+
+/* bento grid */
+.bento{display:grid;grid-template-columns:repeat(12,1fr);gap:14px}
+.block{background:var(--porcelain);border:1px solid transparent;border-radius:var(--r-outer);box-shadow:var(--shadow);padding:30px;position:relative;overflow:hidden}
+.brand{grid-column:span 7;grid-row:span 2;display:flex;flex-direction:column;justify-content:space-between;min-height:430px;background:linear-gradient(150deg,#fdfaf6 0%,var(--porcelain) 55%,#f2e4ec 100%)}
+.brand h1{font-family:Fraunces,Georgia,serif;font-weight:300;font-size:clamp(44px,6.2vw,78px);line-height:1.02;letter-spacing:-.015em;margin:18px 0 18px}
+.brand h1 em{font-style:italic;color:var(--berry)}
+.brand p.lede{font-size:18px;color:var(--muted);max-width:52ch}
+.brand .row{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px;align-items:center}
+.meta-row{display:flex;gap:26px;flex-wrap:wrap;margin-top:34px;padding-top:20px;border-top:1px solid var(--silver-2);font-size:13.5px;color:var(--muted)}
+.meta-row strong{color:var(--ink);display:block;font-size:15px}
+
+.btn{display:inline-flex;align-items:center;gap:9px;background:var(--plum);color:#fdfaf6;text-decoration:none;font-weight:700;font-size:15px;padding:15px 26px;border-radius:var(--r-chip);border:1px solid transparent;cursor:pointer;position:relative;overflow:hidden;transition:transform 150ms ease-out,background 150ms ease-out;-webkit-tap-highlight-color:transparent}
+.btn::after{content:"";position:absolute;top:0;left:-80%;width:55%;height:100%;background:linear-gradient(105deg,transparent,rgba(255,255,255,.35),transparent);transform:skewX(-20deg);transition:left 600ms var(--ease)}
+.btn:not(:disabled):active{transform:scale(.96)}
+.btn.ghost{background:transparent;color:var(--plum);border-color:var(--silver)}
+@media(hover:hover){.btn:hover{background:var(--berry)}.btn:hover::after{left:130%}.btn.ghost:hover{background:#fff;color:var(--berry)}}
+
+.consult{grid-column:span 5;background:linear-gradient(160deg,var(--plum-2),var(--plum) 70%);color:#f7eef4;display:flex;flex-direction:column;justify-content:space-between;gap:22px}
+.consult h2{font-family:Fraunces,Georgia,serif;font-weight:300;font-size:clamp(30px,3.4vw,42px);line-height:1.12}
+.consult h2 em{font-style:italic;color:#e9a8c8}
+.consult p{color:#d9c3d6;font-size:15.5px}
+.consult .btn{background:#fdfaf6;color:var(--plum);align-self:flex-start}
+@media(hover:hover){.consult .btn:hover{background:#f3dbe9}}
+
+.visual{grid-column:span 5;min-height:300px;padding:0}
+.visual .art{position:absolute;inset:0;background:
+  radial-gradient(120% 90% at 85% 10%,#c98bb0 0%,transparent 55%),
+  radial-gradient(90% 90% at 10% 90%,#5c2a5e 0%,transparent 60%),
+  linear-gradient(145deg,#8a3a6e,#471a45 60%,#2e1230);
+  outline:1px solid oklch(0 0 0/.1);outline-offset:-1px}
+.visual .art::before,.visual .art::after{content:"";position:absolute;border:1px solid rgba(255,255,255,.35);border-radius:50%}
+.visual .art::before{width:340px;height:340px;right:-90px;top:-110px}
+.visual .art::after{width:210px;height:210px;left:-60px;bottom:-80px;border-color:rgba(255,255,255,.22)}
+.visual .bigword{position:absolute;left:28px;bottom:22px;font-family:Fraunces,Georgia,serif;font-style:italic;font-weight:300;font-size:clamp(34px,4vw,52px);color:rgba(253,250,246,.94);line-height:1}
+.badge{position:absolute;top:22px;left:22px;background:rgba(253,250,246,.94);border:1px solid transparent;border-radius:var(--r-inner);box-shadow:var(--shadow);padding:13px 17px;font-size:13px;font-weight:700;color:var(--plum)}
+.badge span{display:block;font-weight:500;color:var(--muted);font-size:12.5px}
+
+.approach{grid-column:span 4;transition:box-shadow 300ms var(--ease),transform 300ms var(--ease)}
+.approach .num{font-family:"JetBrains Mono",monospace;font-size:13px;color:var(--silver);font-weight:500}
+.approach h3{font-family:Fraunces,Georgia,serif;font-weight:500;font-size:26px;margin:14px 0 9px;line-height:1.15}
+.approach p{color:var(--muted);font-size:15px}
+.approach.lit{box-shadow:0 0 0 2px var(--berry),var(--shadow);transform:translateY(-3px)}
+.approach.lit .num{color:var(--berry)}
+
+.marquee{grid-column:span 12;background:var(--plum);color:#f3e3ee;border-radius:var(--r-outer);padding:16px 0;overflow:hidden;border:1px solid transparent;box-shadow:var(--shadow)}
+.marquee .track{display:flex;gap:0;width:max-content;white-space:nowrap;font-family:Fraunces,Georgia,serif;font-style:italic;font-size:21px}
+.marquee .track span{padding:0 26px}
+.marquee .track i{color:var(--berry-soft);font-style:normal}
+
+.booking{grid-column:span 8}
+.booking h2,.faq h2{font-family:Fraunces,Georgia,serif;font-weight:300;font-size:clamp(30px,3.6vw,44px);line-height:1.1;margin:12px 0 10px}
+.booking h2 em,.faq h2 em{font-style:italic;color:var(--berry)}
+.booking .sub{color:var(--muted);max-width:62ch;font-size:15.5px}
+form{margin-top:26px;display:grid;gap:22px}
+fieldset{border:0}
+legend,.flabel{font-family:"JetBrains Mono",monospace;font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--berry);margin-bottom:11px;display:block}
+.chips{display:flex;flex-wrap:wrap;gap:9px}
+.chip{font:inherit;font-size:14px;font-weight:600;padding:11px 18px;border-radius:var(--r-chip);border:1px solid var(--silver);background:#fff;color:var(--ink);cursor:pointer;transition:transform 150ms ease-out,background 150ms ease-out,color 150ms ease-out,border-color 150ms ease-out;-webkit-tap-highlight-color:transparent}
+.chip:not(:disabled):active{transform:scale(.96)}
+.chip[aria-pressed="true"]{background:var(--plum);color:#fdfaf6;border-color:var(--plum)}
+@media(hover:hover){.chip:hover{border-color:var(--berry);color:var(--berry)}.chip[aria-pressed="true"]:hover{color:#fdfaf6}}
+.fields{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.field{display:grid;gap:7px}
+input,select,textarea{font:inherit;font-size:15px;padding:14px 16px;border:1px solid var(--silver);border-radius:var(--r-inner);background:#fff;color:var(--ink);width:100%}
+input:focus,select:focus,textarea:focus{outline:2px solid var(--berry-soft);outline-offset:1px;border-color:var(--berry)}
+.summary{display:none;background:#f6ecf2;border:1px solid #e4c9da;border-radius:var(--r-inner);padding:20px}
+.summary.show{display:block}
+.summary h3{font-family:Fraunces,Georgia,serif;font-size:23px;font-weight:500;margin-bottom:8px}
+.summary p{color:var(--muted);font-size:14.5px}
+.summary .ref{font-family:"JetBrains Mono",monospace;color:var(--berry);font-weight:500}
+.summary .btn{margin-top:16px}
+.note{font-size:13px;color:var(--muted)}
+
+.contact{grid-column:span 4;background:linear-gradient(165deg,#fff,var(--porcelain) 60%,#efe4ee);display:flex;flex-direction:column;gap:18px}
+.contact h2{font-family:Fraunces,Georgia,serif;font-weight:300;font-size:32px;line-height:1.12}
+.contact ul{list-style:none;display:grid;gap:14px;font-size:15px}
+.contact li span{display:block;font-family:"JetBrains Mono",monospace;font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--berry);margin-bottom:3px}
+.contact a{text-decoration:none;font-weight:700}
+@media(hover:hover){.contact a:hover{color:var(--berry)}}
+
+.faq{grid-column:span 12}
+.faq-grid{display:grid;grid-template-columns:1fr 1.4fr;gap:34px;align-items:start}
+.acc{border-top:1px solid var(--silver-2)}
+.acc button{width:100%;background:none;border:0;border-bottom:1px solid var(--silver-2);font:inherit;text-align:left;padding:19px 4px;font-weight:700;font-size:16px;cursor:pointer;display:flex;justify-content:space-between;gap:16px;color:var(--ink);-webkit-tap-highlight-color:transparent}
+.acc .plus{color:var(--berry);font-weight:400;font-size:22px;line-height:1;transition:transform 250ms var(--ease)}
+.acc button[aria-expanded="true"] .plus{transform:rotate(45deg)}
+.acc .panel{max-height:0;overflow:hidden;transition:max-height 350ms var(--ease)}
+.acc .panel p{padding:2px 4px 20px;color:var(--muted);font-size:15px;max-width:68ch}
+
+footer{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;padding:24px 8px 6px;color:var(--muted);font-size:13.5px}
+footer .wm{font-family:Fraunces,Georgia,serif;font-size:19px;color:var(--ink)}
+
+/* continuous loops (motion floor): slow art zoom, floating badge, marquee */
+@media(prefers-reduced-motion:no-preference){
+  .visual .art{animation:slowZoom 16s ease-in-out infinite alternate}
+  .badge{animation:floatBadge 5.5s ease-in-out infinite}
+  .marquee .track{animation:marqueeMove 30s linear infinite}
+}
+@keyframes slowZoom{from{transform:scale(1)}to{transform:scale(1.14)}}
+@keyframes floatBadge{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
+@keyframes marqueeMove{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+@media(hover:hover){
+  .approach:hover{transform:translateY(-3px)}
+}
+@media(prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{animation:none!important;transition:opacity 150ms ease-out!important}
+}
+@media(max-width:960px){
+  .brand,.consult,.visual,.booking,.contact{grid-column:span 12}
+  .approach{grid-column:span 12}
+  .brand{min-height:0}
+  .faq-grid{grid-template-columns:1fr}
+  .fields{grid-template-columns:1fr}
+  .top nav{display:none}
+  .block{padding:24px}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <div class="wordmark">Beauty <em>Lines</em></div>
+    <nav aria-label="Page">
+      <a href="#approach">Approach</a>
+      <a href="#book">Book a consultation</a>
+      <a href="#faq">Questions</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <a class="call" href="tel:+16477399131">647-739-9131</a>
+  </header>
+
+  <main class="bento">
+    <section class="block brand" data-reveal>
+      <div>
+        <p class="label">Medical aesthetics · Toronto, Ontario</p>
+        <h1>Calm, considered care, <em>planned around you.</em></h1>
+        <p class="lede">Beauty Lines is a medical aesthetics clinic in Toronto. Every visit begins with a conversation, so your plan is shaped by your concerns, your questions and your pace.</p>
+        <div class="row">
+          <a class="btn" href="#book">Request a complimentary consultation</a>
+          <a class="btn ghost" href="#approach">How it works</a>
+        </div>
+      </div>
+      <div class="meta-row">
+        <div><strong>By appointment only</strong>Your time is reserved for you</div>
+        <div><strong>Consultation first</strong>The first step to a personalised plan</div>
+        <div><strong>Never rushed</strong>Space to ask every question</div>
+      </div>
+    </section>
+
+    <section class="block consult" data-reveal>
+      <div>
+        <p class="label light">Start here</p>
+        <h2 style="margin-top:14px">A complimentary consultation, <em>before anything else.</em></h2>
+      </div>
+      <p>Complimentary consultations are available. It is a chance to talk through what is on your mind, hear your options in plain language, and decide together whether a treatment plan makes sense for you. No pressure to proceed.</p>
+      <a class="btn" href="#book">Book your consultation</a>
+    </section>
+
+    <section class="block visual" data-reveal aria-label="Beauty Lines clinic mood">
+      <div class="art"></div>
+      <div class="badge">By appointment only<span>Toronto, Ontario</span></div>
+      <div class="bigword">never rushed.</div>
+    </section>
+
+    <section class="block approach" id="approach" data-reveal data-cycle>
+      <p class="num">01</p>
+      <h3>We listen first</h3>
+      <p>Your consultation starts with your concerns and your goals, in your own words. Questions are welcome at every step.</p>
+    </section>
+    <section class="block approach" data-reveal data-cycle>
+      <p class="num">02</p>
+      <h3>A plan made for you</h3>
+      <p>Together, you shape a personalised treatment plan that fits your skin, your schedule and your comfort level.</p>
+    </section>
+    <section class="block approach" data-reveal data-cycle>
+      <p class="num">03</p>
+      <h3>At your pace</h3>
+      <p>Appointments are unhurried by design. Take time to think things over. The decision is always yours.</p>
+    </section>
+
+    <div class="marquee" aria-hidden="true">
+      <div class="track" id="marqueeTrack">
+        <span>Complimentary consultations</span><i>·</i><span>By appointment only</span><i>·</i><span>Personalised treatment plans</span><i>·</i><span>Never rushed</span><i>·</i><span>Toronto, Ontario</span><i>·</i>
+      </div>
+    </div>
+
+    <section class="block booking" id="book" data-reveal>
+      <p class="label">Request an appointment</p>
+      <h2>Book your <em>consultation.</em></h2>
+      <p class="sub">Tell us what you would like to discuss and when suits you. This form prepares an email enquiry to the clinic, and you will get a reference to quote when you write or call.</p>
+      <form id="bookForm" novalidate>
+        <fieldset>
+          <legend>What would you like to discuss?</legend>
+          <div class="chips" id="concernChips">
+            <button type="button" class="chip" aria-pressed="true">Skin concerns</button>
+            <button type="button" class="chip" aria-pressed="false">Facial rejuvenation</button>
+            <button type="button" class="chip" aria-pressed="false">Body concerns</button>
+            <button type="button" class="chip" aria-pressed="false">A general consultation</button>
+            <button type="button" class="chip" aria-pressed="false">Not sure yet</button>
+          </div>
+        </fieldset>
+        <div class="fields">
+          <div class="field">
+            <label class="flabel" for="date">Preferred date</label>
+            <input type="date" id="date" required>
+          </div>
+          <div class="field">
+            <label class="flabel" for="time">Preferred time</label>
+            <select id="time">
+              <option>Morning</option><option>Midday</option><option>Afternoon</option><option>Early evening</option><option>Flexible</option>
+            </select>
+          </div>
+          <div class="field">
+            <label class="flabel" for="name">Your name</label>
+            <input type="text" id="name" autocomplete="name" placeholder="Full name" required>
+          </div>
+          <div class="field">
+            <label class="flabel" for="phone">Phone</label>
+            <input type="tel" id="phone" autocomplete="tel" placeholder="Best number to reach you" required>
+          </div>
+          <div class="field" style="grid-column:1/-1">
+            <label class="flabel" for="email">Email</label>
+            <input type="email" id="email" autocomplete="email" placeholder="you@example.com" required>
+          </div>
+          <div class="field" style="grid-column:1/-1">
+            <label class="flabel" for="notes">Anything we should know? (optional)</label>
+            <textarea id="notes" rows="3" placeholder="Questions you would like to cover in your consultation"></textarea>
+          </div>
+        </div>
+        <div>
+          <button class="btn" type="submit">Prepare my consultation request</button>
+          <p class="note" id="formNote" style="margin-top:12px">Your request opens in your email app, addressed to info@beautylines.ca. Nothing is sent until you press send there.</p>
+        </div>
+        <div class="summary" id="summary" role="status" aria-live="polite"></div>
+      </form>
+    </section>
+
+    <aside class="block contact" id="contact" data-reveal>
+      <div>
+        <p class="label">Visit</p>
+        <h2 style="margin-top:12px">Toronto, by appointment.</h2>
+      </div>
+      <ul>
+        <li><span>Phone</span><a href="tel:+16477399131">647-739-9131</a></li>
+        <li><span>Email</span><a href="mailto:info@beautylines.ca">info@beautylines.ca</a></li>
+        <li><span>Instagram</span><a href="https://www.instagram.com/beautylines.ca/" target="_blank" rel="noopener">@beautylines.ca</a></li>
+        <li><span>Appointments</span>By appointment only. Complimentary consultations available.</li>
+      </ul>
+      <a class="btn ghost" href="#book">Request a consultation</a>
+    </aside>
+
+    <section class="block faq" id="faq" data-reveal>
+      <div class="faq-grid">
+        <div>
+          <p class="label">Good to know</p>
+          <h2>Questions, <em>answered calmly.</em></h2>
+          <p style="color:var(--muted);font-size:15.5px">Anything else on your mind? Bring it to your consultation, or write to info@beautylines.ca.</p>
+        </div>
+        <div>
+          <div class="acc">
+            <button type="button" aria-expanded="false">What happens at a consultation?<span class="plus">+</span></button>
+            <div class="panel"><p>You talk through your concerns and goals, ask every question you have, and hear your options in plain language. From there, a personalised treatment plan can be shaped together. There is no obligation to proceed.</p></div>
+          </div>
+          <div class="acc">
+            <button type="button" aria-expanded="false">Is the consultation really complimentary?<span class="plus">+</span></button>
+            <div class="panel"><p>Yes, complimentary consultations are available. It is the first step, so you can make an informed decision before anything else.</p></div>
+          </div>
+          <div class="acc">
+            <button type="button" aria-expanded="false">Do I need an appointment?<span class="plus">+</span></button>
+            <div class="panel"><p>Yes, Beauty Lines is by appointment only, so your time is reserved for you and visits are never rushed. Use the form above, call 647-739-9131, or email info@beautylines.ca.</p></div>
+          </div>
+          <div class="acc">
+            <button type="button" aria-expanded="false">What will my treatment cost?<span class="plus">+</span></button>
+            <div class="panel"><p>That depends on the personalised plan shaped at your consultation, so pricing is discussed with you directly once your options are clear. You will always know the details before you decide.</p></div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wm">Beauty Lines</div>
+    <div>Medical aesthetics · Toronto, Ontario · By appointment only</div>
+    <div>Sample website built by Villesage</div>
+  </footer>
+</div>
+
+<script>
+(function(){
+  var reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+  // Marquee: duplicate track content for a seamless loop
+  var track = document.getElementById("marqueeTrack");
+  if (track) track.innerHTML += track.innerHTML;
+
+  // Entrance reveals: initial states set in JS only, so content survives without JS
+  if (!reduced && "IntersectionObserver" in window) {
+    var items = document.querySelectorAll("[data-reveal]");
+    items.forEach(function(el, i){
+      el.style.opacity = "0";
+      el.style.transform = "translateY(12px)";
+      el.style.filter = "blur(4px)";
+      el.style.transition = "opacity 300ms ease-out, transform 300ms ease-out, filter 300ms ease-out";
+      el.style.transitionDelay = (Math.min(i,6) * 100) + "ms";
+    });
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(e){
+        if (e.isIntersecting) {
+          e.target.style.opacity = "1";
+          e.target.style.transform = "none";
+          e.target.style.filter = "none";
+          io.unobserve(e.target);
+        }
+      });
+    }, {threshold: 0.08});
+    items.forEach(function(el){ io.observe(el); });
+  }
+
+  // Continuous loop: timed highlight cycle across the approach blocks
+  if (!reduced) {
+    var cycle = document.querySelectorAll("[data-cycle]");
+    var idx = 0;
+    if (cycle.length) {
+      cycle[0].classList.add("lit");
+      setInterval(function(){
+        cycle[idx].classList.remove("lit");
+        idx = (idx + 1) % cycle.length;
+        cycle[idx].classList.add("lit");
+      }, 2600);
+    }
+  }
+
+  // Concern picker
+  var concern = "Skin concerns";
+  var chips = document.querySelectorAll("#concernChips .chip");
+  chips.forEach(function(chip){
+    chip.addEventListener("click", function(){
+      chips.forEach(function(c){ c.setAttribute("aria-pressed","false"); });
+      chip.setAttribute("aria-pressed","true");
+      concern = chip.textContent.trim();
+    });
+  });
+
+  // FAQ accordion, smooth height
+  document.querySelectorAll(".acc button").forEach(function(btn){
+    btn.addEventListener("click", function(){
+      var panel = btn.nextElementSibling;
+      var open = btn.getAttribute("aria-expanded") === "true";
+      document.querySelectorAll(".acc button").forEach(function(b){
+        b.setAttribute("aria-expanded","false");
+        b.nextElementSibling.style.maxHeight = "0px";
+      });
+      if (!open) {
+        btn.setAttribute("aria-expanded","true");
+        panel.style.maxHeight = panel.scrollHeight + "px";
+      }
+    });
+  });
+
+  // Booking flow: validate, generate reference, compose mailto enquiry
+  var dateInput = document.getElementById("date");
+  dateInput.min = new Date().toISOString().split("T")[0];
+  document.getElementById("bookForm").addEventListener("submit", function(ev){
+    ev.preventDefault();
+    var name = document.getElementById("name").value.trim();
+    var phone = document.getElementById("phone").value.trim();
+    var email = document.getElementById("email").value.trim();
+    var date = dateInput.value;
+    var time = document.getElementById("time").value;
+    var notes = document.getElementById("notes").value.trim();
+    var note = document.getElementById("formNote");
+    if (!name || !phone || !email || !date) {
+      note.textContent = "Please add your name, phone, email and a preferred date so the clinic can reply.";
+      note.style.color = "#7a2455";
+      return;
+    }
+    var ref = "BL-" + Math.random().toString(36).slice(2,7).toUpperCase();
+    var prettyDate = new Date(date + "T12:00:00").toLocaleDateString("en-CA", {weekday:"long", year:"numeric", month:"long", day:"numeric"});
+    var subject = "Consultation request " + ref + " from " + name;
+    var body = [
+      "Hello Beauty Lines,",
+      "",
+      "I would like to request a complimentary consultation.",
+      "",
+      "Reference: " + ref,
+      "Name: " + name,
+      "Phone: " + phone,
+      "Email: " + email,
+      "I would like to discuss: " + concern,
+      "Preferred date: " + prettyDate,
+      "Preferred time: " + time,
+      notes ? "Notes: " + notes : "",
+      "",
+      "Thank you."
+    ].filter(Boolean).join("\n");
+    var mailto = "mailto:info@beautylines.ca?subject=" + encodeURIComponent(subject) + "&body=" + encodeURIComponent(body);
+    var summary = document.getElementById("summary");
+    summary.innerHTML = "<h3>Your request is ready, " + name.split(" ")[0] + ".</h3>" +
+      "<p>Reference <span class=\"ref\">" + ref + "</span> · " + concern + " · " + prettyDate + ", " + time.toLowerCase() + ".</p>" +
+      "<p style=\"margin-top:8px\">Send it to the clinic from your email app, or call 647-739-9131 and quote your reference.</p>" +
+      "<a class=\"btn\" href=\"" + mailto + "\">Email my request to Beauty Lines</a>";
+    summary.classList.add("show");
+    summary.scrollIntoView({behavior: reduced ? "auto" : "smooth", block: "nearest"});
+  });
+})();
+</script>
+</body>
+</html>
